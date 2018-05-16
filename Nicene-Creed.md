@@ -1,4 +1,4 @@
-The Nicene Creed
+## The Nicene Creed
 
 ```
 We believe in one Director,
